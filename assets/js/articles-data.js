@@ -1899,7 +1899,7 @@ I can’t complain much.
   'Meeting_myself_again': {
     title: "Meeting myself again",
     date: '3/11/2026',
-    status: 'NEW !!',
+    status: '',
     sections: [
       {
         id: 'introduction',
@@ -1968,10 +1968,12 @@ I can’t complain much.
       }
     ]
   },
+
+
   'For_what_is_a_man_if_not_for_building?': {
     title: "For what is a man if not for building?",
     date: '7/11/2026',
-    status: 'COMING SOON',
+    status: 'NEW !!',
     sections: [
       {
         id: 'introduction',
@@ -1980,11 +1982,67 @@ I can’t complain much.
           `<span class="font-philo" style="flex-direction: column; gap: 0.5em;">
   <span>"The most important message I can deliver is a message of work: to work again, to work always... The essence of life is work."</span>
   <span>— Abdoulaye Wade, former president of Senegal.</span>
-</span>`,
+</span>
+
+To do and make stuff happen is something great.
+
+It feels like you are, in the realest sense, living your life.
+
+Sometimes, we forget that we can have an active existence on this planet..
+And life is, at the end of the day, a material world.
+So what better joy than having the material crafted by your will?
+
+Especially when you do something you deem worthy and that people appreciate.
+Because people are beautiful too. Someone just like you, building.
+Which adds a whole new dimension to this great thing that is "Building"
+
+Men are made to go through it to make the cities and the technologies.
+It is only worth it when we go through it. I guess suffering makes it much more rewarding.
+There is a sense of contentment when it's hard and you're able to get a good thing out of it.
+I don't care how simple that is, I am chasing that feeling!
+
+   
+We need (and I am referring to myself here) to get out of our head and into our will and the part of our brain that wants what it needs to do.
+We (as men) are creatures that build.
+Think about how beautiful it would be to solve cancer.
+
+Not from an achievement point of view, but just the idea of making it happen to have it checked out, considering all the human experiences that go with it.
+
+Recently I had a thought and told some friends:
+What if we built a téléphérique (cable car) on campus, at the open-space walkway?
+-> They laughed.
+
+Why? Just to build it. Because who doesn't like cool shit?
+And we could show off with it, and use it as proof that our university is better on some superficial shit.
+It would serve no better purpose than just a golf cart or any other elementary transport vehicle.
+But it would damn show that we can build stuff and we make it work.
+which is the essence of human life, I would say.
+
+What a great life we have on this planet, where thoughts can turn into action.
+I am grateful and ready for it, always.
+`,
+
       }
     ]
   },
 
 
 
+  'Feeling_good_feels_really_good': {
+    title: "Feeling good -feels really good",
+    date: '21/11/2026',
+    status: 'COMING SOON',
+    sections: [
+      {
+        id: 'introduction',
+        title: 'Introduction',
+        content: 
+          `I am so grateful for life. content.
+          Yesterday I dreamt I had 2 daughters and they were so cute!
+          It was an amazing feeling hugging them.
+
+          `,
+      }
+    ]
+  },
 };

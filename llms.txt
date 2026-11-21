@@ -34,6 +34,8 @@ The site is a static HTML/CSS/JavaScript project (3D WebGL2 animations have a Ru
 
 - [And what is a man if not for Work?](https://mehdibahlaoui.com/articles/article.html#And_what_is_a_man_if_not_for_Work?): 7 Nov 2026
 
+- [Feeling good feels really good](https://mehdibahlaoui.com/articles/article.html#Feeling_good_feels_really_good): 21 Nov 2026
+
 ## Music
 
 - [Survivors](https://mehdibahlaoui.com/music/track.html#welcome-to-rap-battle): original track by Mehdi Bahlaoui with time-synced lyrics and annotations
